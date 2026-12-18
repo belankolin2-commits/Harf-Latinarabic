@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>18.0</KeymanDeveloperVersion>
+    <FileVersion>7.0</FileVersion>
+  </System>
+  <Options>
+    <FollowKeyboardVersion/>
+  </Options>
+  <Info>
+    <Name URL="">Harf Arabic</Name>
+    <Copyright URL="">Harf IME</Copyright>
+    <Description URL="">Type Arabic with Latin letters, one key per letter. th/dh/sh merge into one letter; Tab splits or re-merges them. Optional vowel-mark mode and Arabizi digits.</Description>
+  </Info>
+  <Files>
+    <File>
+      <Name>..\build\harf.kmx</Name>
+      <Description>Keyboard Harf Arabic</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kmx</FileType>
+    </File>
+    <File>
+      <Name>..\build\harf.kvk</Name>
+      <Description>On-screen keyboard</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kvk</FileType>
+    </File>
+    <File>
+      <Name>welcome.htm</Name>
+      <Description>Key reference shown after install</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+    <File>
+      <Name>harf.ico</Name>
+      <Description>Keyboard icon</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.ico</FileType>
+    </File>
+  </Files>
+  <Keyboards>
+    <Keyboard>
+      <Name>Harf Arabic</Name>
+      <ID>harf</ID>
+      <Version>1.1</Version>
+      <Languages>
+        <Language ID="ar">Arabic</Language>
+        <Language ID="ar-SA">Arabic (Saudi Arabia)</Language>
+        <Language ID="ar-AE">Arabic (United Arab Emirates)</Language>
+        <Language ID="ar-EG">Arabic (Egypt)</Language>
+        <Language ID="ar-JO">Arabic (Jordan)</Language>
+        <Language ID="ar-MA">Arabic (Morocco)</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+</Package>

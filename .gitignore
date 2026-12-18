@@ -1,0 +1,11 @@
+# Keyman for Windows files downloaded by make-installer.bat (about 90-110 MB each)
+installer-files/
+
+# Build output: keep only the two files meant for users
+build/*
+!build/harf-arabic-setup-*.exe
+!build/harf.kmp
+
+# Keyman Developer per-user settings, Python cache
+*.kpj.user
+__pycache__/
